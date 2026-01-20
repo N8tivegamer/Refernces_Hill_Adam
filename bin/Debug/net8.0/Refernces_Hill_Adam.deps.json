@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Refernces_Hill_Adam/1.0.0": {
+        "runtime": {
+          "Refernces_Hill_Adam.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Refernces_Hill_Adam/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
